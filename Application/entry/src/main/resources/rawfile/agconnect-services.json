@@ -1,0 +1,103 @@
+{
+  "agcgw": {
+    "url": "connect-drcn.dbankcloud.cn",
+    "backurl": "connect-drcn.hispace.hicloud.com",
+    "websocketurl": "connect-ws-drcn.hispace.dbankcloud.cn",
+    "websocketbackurl": "connect-ws-drcn.hispace.dbankcloud.com"
+  },
+  "agcgw_all": {
+    "SG": "connect-dra.dbankcloud.cn",
+    "SG_back": "connect-dra.hispace.hicloud.com",
+    "CN": "connect-drcn.dbankcloud.cn",
+    "CN_back": "connect-drcn.hispace.hicloud.com",
+    "RU": "connect-drru.hispace.dbankcloud.ru",
+    "RU_back": "connect-drru.hispace.dbankcloud.cn",
+    "DE": "connect-dre.dbankcloud.cn",
+    "DE_back": "connect-dre.hispace.hicloud.com"
+  },
+  "websocketgw_all": {
+    "SG": "connect-ws-dra.hispace.dbankcloud.cn",
+    "SG_back": "connect-ws-dra.hispace.dbankcloud.com",
+    "CN": "connect-ws-drcn.hispace.dbankcloud.cn",
+    "CN_back": "connect-ws-drcn.hispace.dbankcloud.com",
+    "RU": "connect-ws-drru.hispace.dbankcloud.ru",
+    "RU_back": "connect-ws-drru.hispace.dbankcloud.cn",
+    "DE": "connect-ws-dre.hispace.dbankcloud.cn",
+    "DE_back": "connect-ws-dre.hispace.dbankcloud.com"
+  },
+  "client": {
+    "cp_id": "30086000808705488",
+    "product_id": "461323198429874175",
+    "client_id": "1672342072788520960",
+    "client_secret": "[!00C6B583A658D47A46267E05315CB83F92EAFE7C89AFDC27A4B2B4F2873A820832908E362A850BA7C26C37B9CFD624CA8BA714FB81BC9E237CF67325A2CEE6EBA80330266B02C76B733E80C894DC4E68A953CBA01F92625C5B38633FF8EE77EAAF]",
+    "project_id": "461323198429874175",
+    "app_id": "6917571588724240664",
+    "api_key": "[!00FEB9260BA2B44CD01FFB425029E8E599EEA385E305ED209457524F5397215AABB33A18AF16C8E8C259EFDB0208E224CBC74CE433374CE8A67C01C7765FD03DB8428BA93047688DEC35C522B0C40C682C59B07A48B669C5CEE684B223E8478C26CF579E8108697896DA7D142A9DEDCE03D3D678B9E9ECCF8B2F9F559DFFC693F1]",
+    "package_name": "test.huawei.myapplication"
+  },
+  "oauth_client": {
+    "client_id": "6917571588724240664",
+    "client_type": 30
+  },
+  "app_info": {
+    "app_id": "6917571588724240664",
+    "package_name": "test.huawei.myapplication"
+  },
+  "code": {
+    "code1": "700313392A6DDA4B9B860D1A47A89766",
+    "code2": "5E977C08199F5F4DD85412E03B778759",
+    "code3": "EBF738028BC723EDD2949CB7142C777C",
+    "code4": "AE6A9C3CC02BFE6EBE6A18B6C556B8F2"
+  },
+  "service": {
+    "analytics": {
+      "collector_url": "datacollector-drcn.dt.hicloud.com,datacollector-drcn.dt.dbankcloud.cn",
+      "collector_url_cn": "datacollector-drcn.dt.hicloud.com,datacollector-drcn.dt.dbankcloud.cn",
+      "collector_url_de": "datacollector-dre.dt.hicloud.com,datacollector-dre.dt.dbankcloud.cn",
+      "collector_url_ru": "datacollector-drru.dt.dbankcloud.ru,datacollector-drru.dt.hicloud.com",
+      "collector_url_sg": "datacollector-dra.dt.hicloud.com,datacollector-dra.dt.dbankcloud.cn",
+      "resource_id": "p1",
+      "channel_id": ""
+    },
+    "ml": {
+      "mlservice_url": "ml-api-drcn.ai.dbankcloud.com,ml-api-drcn.ai.dbankcloud.cn"
+    },
+    "cloudstorage": {
+      "storage_url": "https://agc-storage-drcn.platform.dbankcloud.cn",
+      "storage_url_ru": "https://agc-storage-drru.cloud.huawei.ru",
+      "storage_url_sg": "https://ops-dra.agcstorage.link",
+      "storage_url_de": "https://ops-dre.agcstorage.link",
+      "storage_url_cn": "https://agc-storage-drcn.platform.dbankcloud.cn",
+      "storage_url_ru_back": "https://agc-storage-drru.cloud.huawei.ru",
+      "storage_url_sg_back": "https://agc-storage-dra.cloud.huawei.asia",
+      "storage_url_de_back": "https://agc-storage-dre.cloud.huawei.eu",
+      "storage_url_cn_back": "https://agc-storage-drcn.cloud.huawei.com.cn",
+      "default_storage": "default-bucket-sisy9"
+    },
+    "search": {
+      "url": "https://search-drcn.cloud.huawei.com"
+    },
+    "edukit": {
+      "edu_url": "edukit.cloud.huawei.com.cn",
+      "dh_url": "edukit.cloud.huawei.com.cn"
+    }
+  },
+  "region": "CN",
+  "configuration_version": "3.0",
+  "appInfos": [
+    {
+      "package_name": "test.huawei.myapplication",
+      "client": {
+        "client_secret": "[!00D6BB925188A4680AA76A7B1B34CE36638FBA34851F531B9DC88EB0DEFE3C05373CD2F48A53E2180D0DF695AF95349A3603B92537DB0E4F914B2BCE1D4308B54466EDDF4BE4DD5DCD12A1AA79326FFB35D90BC0A868921EE9E7FFCC0CAF2D1D30]",
+        "app_id": "6917571588724240664",
+        "api_key": "[!003F80442D12E68F6CE6C8EB16FD89BD01C0A19700A5377FCF04BC09017254322468CBB4C80057C337E96EA8D50ED5FF229DF6458D79E2835246A9B124B3D19479CE56B7BB443C107794BF52654AF59B120F8C059C0AEF282F46B45D8F244D29C652CF39AA36A13088AD1DDE6203D609F4126B6315CDA1E0840CA719EFE95CBDDB]"
+      },
+      "code": {
+        "code1": "137D7CE918538CC08AFDC8EEEEC31A5BA1AB7505B87E5B0CE09AD91C8F8DCDFB",
+        "code2": "3AC4310D24BCAACC40AE50F9D9B65C339D0D83FD576F622727EA3BBC90320C55",
+        "code3": "97DADBDD5853B42FD846187EF36E3FBD9DE7A8A724AFC0536347C1E209E62FFD",
+        "code4": "F98CA3EB02F467B569234A8BBD8F6A1F"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "appSelected": {
+    "appId": "6917571588724240664",
+    "appName": "数据库",
+    "deviceTypes": [
+      {
+        "appAdapters": "5",
+        "deviceType": 4
+      }
+    ],
+    "enableSites": "CN",
+    "installationFree": 0,
+    "packageType": 7,
+    "projectId": "461323198429874175",
+    "projectName": "shiyan",
+    "siteId": "CN"
+  },
+  "teamId": "30086000808705488"
+}

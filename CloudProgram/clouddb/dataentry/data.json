@@ -1,0 +1,11 @@
+{
+  "cloudDBZoneName": "sql",
+  "objectTypeName": "Test",
+  "objects": [
+    {
+      "id": 1,
+      "message": "冯子津公主"
+
+    }
+  ]
+}

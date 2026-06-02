@@ -1,0 +1,59 @@
+{
+  "objectTypeName": "Test",
+  "fields": [
+    {
+      "fieldName": "id",
+      "fieldType": "Integer",
+      "isNeedEncrypt": false,
+      "notNull": true,
+      "isSensitive":false,
+      "belongPrimaryKey": true
+    },
+    {
+      "fieldName": "message",
+      "fieldType": "String",
+      "isNeedEncrypt": false,
+      "notNull": false,
+      "isSensitive":false,
+      "defaultValue": "",
+      "belongPrimaryKey": false
+    },
+    {
+      "fieldName": "setId",
+      "fieldType": "Integer",
+      "isNeedEncrypt": false,
+      "notNull": false,
+      "isSensitive":false,
+      "defaultValue": "",
+      "belongPrimaryKey": false
+    },
+    {
+      "fieldName": "getId",
+      "fieldType": "Integer",
+      "isNeedEncrypt": false,
+      "notNull": false,
+      "isSensitive":false,
+      "defaultValue": "",
+      "belongPrimaryKey": false
+    }
+  ],
+  "indexes": [
+    {
+      "indexName": "id", "indexList": [{ "fieldName": "testid", "sortType": "ASC" }]
+    }
+  ],
+  "permissions": [
+    {
+      "role": "World", "rights": ["Read", "Upsert", "Delete"]
+    },
+    {
+      "role": "Authenticated", "rights": ["Read", "Upsert", "Delete"]
+    },
+    {
+      "role": "Creator", "rights": ["Read", "Upsert", "Delete"]
+    },
+    {
+      "role": "Administrator", "rights": ["Read", "Upsert", "Delete"]
+    }
+  ]
+}

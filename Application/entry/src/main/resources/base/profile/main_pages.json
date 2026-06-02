@@ -1,0 +1,25 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/CloudDb/CloudDb",
+    "pages/CloudFunction",
+    "pages/CloudStorage",
+    "pages/CloudDb/DbInsert",
+    "pages/test1",
+    "pages/AIPage",
+    "pages/mainPage",
+    "pages/editPage",
+    "pages/test5",
+    "pages/showPage",
+    "pages/addPage",
+    "pages/loginPage",
+    "pages/socializePage",
+    "pages/sendPage",
+    "pages/setPage",
+    "pages/pifuPage",
+    "pages/histotyPage",
+    "pages/lovePage",
+    "pages/caogaoPage",
+    "pages/caogaoSendPage"
+  ]
+}
